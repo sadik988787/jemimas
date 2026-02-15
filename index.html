@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jemimas Peluqueros - Style. Elegance. Confidence.</title>
+    <meta name="description"
+        content="Welcome to Jemimas Peluqueros. Experience style, elegance, and confidence with our personalized hair services.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Jemimas</a> <!-- Full name can be handled via CSS or text -->
+            <nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- Mobile Button inside menu -->
+                    <li><a href="#booking" class="btn btn-primary nav-btn-mobile">Book Now</a></li>
+                </ul>
+                <!-- Desktop Button outside menu -->
+                <a href="#booking" class="btn btn-primary nav-btn-desktop">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Welcome to Jemimas Peluqueros</h1>
+                    <p class="subtitle">Style. Elegance. Confidence.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-secondary">View Services</a>
+                        <a href="#booking" class="btn btn-primary">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <p>At Jemimas Peluqueros, we believe that great hair is the key to confidence. Our salon offers a
+                        relaxing atmosphere where you can unwind while our expert stylists work their magic. We are
+                        dedicated to providing personalized care, using only the best products to ensure your hair looks
+                        and feels amazing. Whether you're looking for a fresh cut, a bold new color, or a specialized
+                        treatment, we are here to bring your vision to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Women’s Haircut & Styling</h3>
+                        <p>Personalized cuts and creative styling tailored to your face shape and lifestyle.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Men’s Haircut</h3>
+                        <p>Modern & classic looks, from fades to distinct executive contours.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Blow Dry & Finish</h3>
+                        <p>Smooth, polished styles perfect for any occasion or just because.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Hair Colour & Highlights</h3>
+                        <p>Stylish colour, rich tones, balayage, and custom highlights.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Hair Treatments</h3>
+                        <p>Deep conditioning & repair care to restore health and shine.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Special Occasion Styling</h3>
+                        <p>Bridal & event hair to make your special moments unforgettable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Gallery Preview</h2>
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Gallery images using Unsplash placeholders -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                            alt="Woman Styling Hair">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1599351431202-0e671372690f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                            alt="Man Haircut">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                            alt="Hair Coloring">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1560066984-12186d30b7d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                            alt="Salon Interior">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="section bg-accent">
+            <div class="container booking-container">
+                <h2 class="section-title">Book an Appointment</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Full Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Your Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Select Service</label>
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected>Choose a service...</option>
+                            <option value="Womens Haircut">Women’s Haircut & Styling</option>
+                            <option value="Mens Haircut">Men’s Haircut</option>
+                            <option value="Blow Dry">Blow Dry & Finish</option>
+                            <option value="Colour">Hair Colour & Highlights</option>
+                            <option value="Treatment">Hair Treatments</option>
+                            <option value="Event Styling">Special Occasion Styling</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date & Time</label>
+                        <input type="datetime-local" id="date" name="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                </form>
+                <div class="whatsapp-link">
+                    <p>Or book via WhatsApp:</p>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <p><strong>Address:</strong> 123 Salon Street, Cityville, ST 12345</p>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <p><strong>Email:</strong> info@jemimaspeluqueros.com</p>
+                    <div class="opening-hours">
+                        <h3>Opening Hours</h3>
+                        <ul>
+                            <li>Monday - Friday: 9:00 AM - 7:00 PM</li>
+                            <li>Saturday: 10:00 AM - 5:00 PM</li>
+                            <li>Sunday: Closed</li>
+                        </ul>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.98731968482413!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes+Square!5e0!3m2!1sen!2sus!4v1510579767645"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Jemimas Peluqueros. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
